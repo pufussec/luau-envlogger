@@ -1,0 +1,23 @@
+{
+  "name": "luau-envlogger",
+  "version": "1.0.0",
+  "description": "Runs a Roblox Luau script in a fake client and tells you what it did",
+  "type": "module",
+  "exports": "./index.mjs",
+  "bin": {
+    "luau-envlogger": "cli.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "index.mjs",
+    "lib",
+    "runtime"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.3"
+  },
+  "license": "MIT"
+}
