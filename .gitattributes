@@ -1,0 +1,3 @@
+* text=auto eol=lf
+runtime/api.luau linguist-vendored
+runtime/datatypes.luau linguist-vendored
